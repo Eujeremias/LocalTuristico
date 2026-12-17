@@ -1,0 +1,45 @@
+:root{
+    font-family: sans-serif;
+    text-align: justify;
+}
+#container{
+    box-sizing: border-box;
+    width: 800px;
+    margin: 0px auto;
+    padding: 24px;
+}
+.apresentation{
+    margin: 80px 0px;
+}
+img{
+    border-radius: 20px;
+    width: 760px;
+}
+.headline{
+    color: #e76c32;
+    font-weight: bold;
+}
+.description{
+    color: #666666;
+    text-align: center;
+    font-size: 12px;
+}
+.description-image{
+    color: #424242;
+}
+li{
+    color: blue;
+}
+
+.div-list li:nth-child(1){
+    color: purple;
+}
+.div-list li:nth-child(2){
+    color: red;
+}
+.div-list li:nth-child(3){
+    color: orange;
+}
+.fim{
+    text-align: center;
+}
